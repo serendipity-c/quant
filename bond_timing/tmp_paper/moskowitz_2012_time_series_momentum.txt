@@ -1,0 +1,344 @@
+ 
+ 
+                                 
+ 
+ 
+Time Series Momentum
+Moskowitz, Tobias J.; Ooi, Yao Hua ; Heje Pedersen, Lasse
+Document Version
+Final published version
+Published in:
+Journal of Financial Economics
+Publication date:
+2012
+License
+CC BY-NC-ND
+Citation for published version (APA):
+Moskowitz, T. J., Ooi, Y. H., & Heje Pedersen, L. (2012). Time Series Momentum. Journal of Financial
+Economics, 104(2), 228-250.
+Link to publication in CBS Research Portal
+General rights
+Copyright and moral rights for the publications made accessible in the public portal are retained by the authors and/or other copyright owners
+and it is a condition of accessing publications that users recognise and abide by the legal requirements associated with these rights.
+Take down policy
+If you believe that this document breaches copyright please contact us (research.lib@cbs.dk) providing details, and we will remove access to
+the work immediately and investigate your claim.
+Download date: 08. Oct. 2026
+Time series momentum $
+Tobias J. Moskowitz a,n, Yao Hua Ooi b, Lasse Heje Pedersen b,c
+a University of Chicago Booth School of Business and NBER, United States
+b AQR Capital Management, United States
+c New York University, Copenhagen Business School, NBER, CEPR, United States
+article info
+Article history:
+Received 16 August 2010
+Received in revised form
+11 July 2011
+Accepted 12 August 2011
+Available online 11 December 2011
+JEL classiﬁcation:
+G12
+G13
+G15
+F37
+Keywords:
+Asset pricing
+Trading volume
+Futures pricing
+International ﬁnancial markets
+Market efﬁciency
+abstract
+We document signiﬁcant ‘‘time series momentum’’ in equity index, currency, commod-
+ity, and bond futures for each of the 58 liquid instruments we consider. We ﬁnd
+persistence in returns for one to 12 months that partially reverses over longer horizons,
+consistent with sentiment theories of initial under-reaction and delayed over-reaction.
+A diversiﬁed portfolio of time series momentum strategies across all asset classes
+delivers substantial abnormal returns with little exposure to standard asset pricing
+factors and performs best during extreme markets. Examining the trading activities of
+speculators and hedgers, we ﬁnd that speculators proﬁt from time series momentum at
+the expense of hedgers.
+& 2011 Elsevier B.V. All rights reserved.1. Introduction: a trending walk down Wall Street
+We document an asset pricing anomaly we term ‘‘time
+series momentum,’’ which is remarkably consistent across
+very different asset classes and markets. Speciﬁcally, we
+ﬁnd strong positive predictability from a security’s own
+past returns for almost ﬁve dozen diverse futures and
+forward contracts that include country equity indexes,
+currencies, commodities, and sovereign bonds over more
+than 25 years of data. We ﬁnd that the past 12-month
+excess return of each instrument is a positive predictor of
+its future return. This time series momentum or ‘‘trend’’
+effect persists for about a year and then partially reverses
+over longer horizons. These ﬁndings are robust across a
+number of subsamples, look-back periods, and holding
+periods. We ﬁnd that 12-month time series momentum
+proﬁts are positive, not just on average across these assets,
+but for every asset contract we examine (58 in total).
+Time series momentum is related to, but different
+from, the phenomenon known as ‘‘momentum’’ in the
+ﬁnance literature, which is primarily cross-sectional in
+nature. The momentum literature focuses on the relative
+performance of securities in the cross-section, ﬁnding that
+securities that recently outperformed their peers over the
+past three to 12 months continue to outperform their
+Contents lists available at SciVerse ScienceDirect
+journal homepage: www.elsevier.com/locate/jfec
+Journal of Financial Economics
+0304-405X/$ - see front matter & 2011 Elsevier B.V. All rights reserved.
+doi:10.1016/j.jﬁneco.2011.11.003
+$ We thank Cliff Asness, Nick Barberis, Gene Fama, John Heaton,
+Ludger Hentschel, Brian Hurst, Andrew Karolyi, John Liew, Matt Richard-
+son, Richard Thaler, Adrien Verdelhan, Robert Vishny, Robert Whitelaw,
+Jeff Wurgler, and seminar participants at NYU and the 2011 AFA
+meetings in Denver, CO for useful suggestions and discussions, and Ari
+Levine and Haibo Lu for excellent research assistance. Moskowitz thanks
+the Initiative on Global Markets at the University of Chicago Booth
+School of Business and CRSP for ﬁnancial support.
+n Corresponding author.
+E-mail address:
+tobias.moskowitz@chicagobooth.edu (T.J. Moskowitz).
+Journal of Financial Economics 104 (2012) 228–250
+
+peers on average over the next month. 1 Rather than focus
+on the relative returns of securities in the cross-section,
+time series momentum focuses purely on a security’s own
+past return.
+We argue that time series momentum directly
+matches the predictions of many prominent behavioral
+and rational asset pricing theories. Barberis, Shleifer, and
+Vishny (1998) , Daniel, Hirshleifer, and Subrahmanyam
+(1998), and Hong and Stein (1999) all focus on a single
+risky asset, therefore having direct implications for time
+series, rather than cross-sectional, predictability. Like-
+wise, rational theories of momentum ( Berk, Green, and
+Naik, 1999 ; Johnson, 2002 ; Ahn, Conrad, and Dittmar,
+2003; Liu and Zhang, 2008 ; Sagi and Seasholes, 2007 ) also
+pertain to a single risky asset.
+Our ﬁnding of positive time series momentum that
+partially reverse over the long-term may be consistent
+with initial under-reaction and delayed over-reaction,
+which theories of sentiment suggest can produce these
+return patterns. 2 However, our results also pose several
+challenges to these theories. First, we ﬁnd that the
+correlations of time series momentum strategies across
+asset classes are larger than the correlations of the asset
+classes themselves. This suggests a stronger common
+component to time series momentum across different
+assets than is present among the assets themselves. Such
+a correlation structure is not addressed by existing beha-
+vioral models. Second, very different types of investors in
+different asset markets are producing the same patterns
+at the same time. Third, we fail to ﬁnd a link between
+time series momentum and measures of investor senti-
+ment used in the literature ( Baker and Wurgler, 2006 ; Qiu
+and Welch, 2006 ).
+To understand the relationship between time series
+and cross-sectional momentum, their underlying drivers,
+and relation to theory, we decompose the returns to a
+time series and cross-sectional momentum strategy fol-
+lowing the framework of Lo and Mackinlay (1990) and
+Lewellen (2002). This decomposition allows us to identify
+the properties of returns that contribute to these patterns,
+and what features are common and unique to the two
+strategies. We ﬁnd that positive auto-covariance in
+futures contracts’ returns drives most of the time series
+and cross-sectional momentum effects we ﬁnd in the
+data. The contribution of the other two return
+components—serial cross-correlations and variation in
+mean returns —is small. In fact, negative serial cross-
+correlations (i.e., lead-lag effects across securities), which
+affect cross-sectional momentum, are negligible and of
+the ‘‘wrong’’ sign among our instruments to explain time
+series momentum. Our ﬁnding that time series and cross-
+sectional momentum proﬁts arise due to auto-covar-
+iances is consistent with the theories mentioned above. 3
+In addition, we ﬁnd that time series momentum captures
+the returns associated with individual stock (cross-sec-
+tional) momentum, most notably Fama and French’s UMD
+factor, despite time series momentum being constructed
+from a completely different set of securities. This ﬁnding
+indicates strong correlation structure between time series
+momentum and cross-sectional momentum even when
+applied to different assets and suggests that our time
+series momentum portfolio captures individual stock
+momentum.
+To better understand what might be driving time
+series momentum, we examine the trading activity of
+speculators and hedgers around these return patterns
+using weekly position data from the Commodity Futures
+Trading Commission (CFTC). We ﬁnd that speculators
+trade with time series momentum, being positioned, on
+average, to take advantage of the positive trend in returns
+for the ﬁrst 12 months and reducing their positions when
+the trend begins to reverse. Consequently, speculators
+appear to be proﬁting from time series momentum at the
+expense of hedgers. Using a vector auto-regression (VAR),
+we conﬁrm that speculators trade in the same direction as
+a return shock and reduce their positions as the shock
+dissipates, whereas hedgers take the opposite side of
+these trades.
+Finally, we decompose time series momentum into the
+component coming from spot price predictability versus
+the ‘‘roll yield’’ stemming from the shape of the futures
+curve. While spot price changes are mostly driven by
+information shocks, the roll yield can be driven by
+liquidity and price pressure effects in futures markets
+that affect the return to holding futures without necessa-
+rily changing the spot price. Hence, this decomposition
+may be a way to distinguish the effects of information
+dissemination from hedging pressure. We ﬁnd that both
+of these effects contribute to time series momentum, but
+1 Cross-sectional momentum has been documented in US equities
+(Jegadeesh and Titman, 1993 ; Asness, 1994 ), other equity markets
+(Rouwenhorst, 1998 ), industries ( Moskowitz and Grinblatt, 1999 ),
+equity indexes ( Asness, Liew, and Stevens, 1997 ; Bhojraj and
+Swaminathan, 2006 ), currencies ( Shleifer and Summers, 1990 ), com-
+modities ( Erb and Harvey, 2006 ; Gorton, Hayashi, and Rouwenhorst,
+2008), and global bond futures ( Asness, Moskowitz, and Pedersen, 2010 ).
+Garleanu and Pedersen (2009) show how to trade optimally on momen-
+tum and reversal in light of transaction costs, and DeMiguel, Nogales,
+and Uppal (2010) show how to construct an optimal portfolio based on
+stocks’ serial dependence and ﬁnd outperformance out-of-sample. Our
+study is related to but different from Asness, Moskowitz, and Pedersen
+(2010) who study cross-sectional momentum and value strategies
+across several asset classes including individual stocks. We complement
+their study by examining time series momentum and its relation to
+cross-sectional momentum and hedging pressure in some of the same
+asset classes.
+2 Under-reaction can result from the slow diffusion of news ( Hong
+and Stein, 1999 ), conservativeness and anchoring biases ( Barberis,
+Shleifer, and Vishny, 1998 ; Edwards, 1968 ), or the disposition effect to
+sell winners too early and hold on to losers too long ( Shefrin and
+Statman, 1985 ; Frazzini, 2006 ). Over-reaction can be caused by positive
+feedback trading ( De Long, Shleifer, Summers, and Waldmann, 1990 ;
+Hong and Stein, 1999 ), over-conﬁdence and self-attribution conﬁrma-
+tion biases ( Daniel, Hirshleifer, and Subrahmanyam, 1998 ), the repre-
+sentativeness heuristic ( Barberis, Shleifer, and Vishny, 1998 ; Tversky
+and Kahneman, 1974 ), herding ( Bikhchandani, Hirshleifer, and Welch,
+1992), or general sentiment ( Baker and Wurgler, 2006 , 2007).
+3 However, this result differs from Lewellen’s (2002) ﬁnding for
+equity portfolio returns that temporal lead-lag effects, rather than
+auto-covariances, appear to be the most signiﬁcant contributor to
+cross-sectional momentum. Chen and Hong (2002) provide a different
+interpretation and decomposition of the Lewellen (2002) portfolios that
+is consistent with auto-covariance being the primary driver of stock
+momentum.
+T.J. Moskowitz et al. / Journal of Financial Economics 104 (2012) 228–250 229
+only spot price changes are associated with long-term
+reversals, consistent with the idea that investors may be
+over-reacting to information in the spot market but that
+hedging pressure is more long-lived and not affected by
+over-reaction.
+Our ﬁnding of time series momentum in virtually
+every instrument we examine seems to challenge the
+‘‘random walk’’ hypothesis, which in its most basic form
+implies that knowing whether a price went up or down in
+the past should not be informative about whether it will
+go up or down in the future. While rejection of the
+random walk hypothesis does not necessarily imply a
+rejection of a more sophisticated notion of market efﬁ-
+ciency with time-varying risk premiums, we further show
+that a diversiﬁed portfolio of time series momentum
+across all assets is remarkably stable and robust, yielding
+a Sharpe ratio greater than one on an annual basis, or
+roughly 2.5 times the Sharpe ratio for the equity market
+portfolio, with little correlation to passive benchmarks in
+each asset class or a host of standard asset pricing factors.
+The abnormal returns to time series momentum also do
+not appear to be compensation for crash risk or tail
+events. Rather, the return to time series momentum tends
+to be largest when the stock market’s returns are most
+extreme—performing best when the market experiences
+large up and down moves. Hence, time series momentum
+may be a hedge for extreme events, making its large
+return premium even more puzzling from a risk-based
+perspective. The robustness of time series momentum for
+very different asset classes and markets suggest that our
+results are not likely spurious, and the relatively short
+duration of the predictability (less than a year) and the
+magnitude of the return premium associated with time
+series momentum present signiﬁcant challenges to the
+random walk hypothesis and perhaps also to the efﬁcient
+market hypothesis, though we cannot rule out the exis-
+tence of a rational theory that can explain these ﬁndings.
+Our study relates to the literature on return autocorrela-
+tion and variance ratios that also ﬁnds deviations from the
+random walk hypothesis ( Fama and French, 1988 ; Lo and
+Mackinlay, 1988; Poterba and Summers, 1988 ). While this
+literature is largely focused on US and global equities,
+Cutler, Poterba, and Summers (1991) study a variety of
+assets including housing and c ollectibles. The literature
+ﬁnds positive return autocorrelations at daily, weekly, and
+monthly horizons and negative autocorrelations at annual
+and multi-year frequencies. We complement this literature
+in several ways. The studies of autocorrelation examine, by
+deﬁnition, return predictability where the length of the
+‘‘look-back period’’ is the same as the ‘‘holding period’’ over
+which returns are predicted. This restriction masks signiﬁ-
+cant predictability that is uncovered once look-back periods
+are allowed to differ from predicted or holding periods. In
+particular, our result that the past 12 months of returns
+strongly predicts returns over the next one month is missed
+by looking at one-year autocorrelations. While return con-
+tinuation can also be detected implicitly from variance
+ratios, we complement the literature by explicitly docu-
+menting the extent of return continuation and by construct-
+ing a time series momentum factor that can help explain
+existing asset pricing phenom ena, such as cross-sectional
+momentum premiums and hedge fund macro and managed
+futures returns. Also, a signiﬁcant component of the higher
+frequency ﬁndings in equities is contaminated by market
+microstructure effects such as stale prices ( Richardson,
+1993; Ahn, Boudoukh, Richardson, and Whitelaw, 2002 ).
+Focusing on liquid futures instead of individual stocks and
+looking at lower frequency data mitigates many of these
+issues. Finally, unique to this literature, we link time series
+predictability to the dynamics of hedger and speculator
+positions and decompose returns into price changes and roll
+yields.
+Our paper is also related to the literature on hedging
+pressure in commodity futures ( Keynes, 1923 ; Fama and
+French, 1987 ; Bessembinder, 1992 ; de Roon, Nijman, and
+Veld, 2000 ). We complement this literature by showing
+how hedger and speculator positions relate to past futures
+returns (and not just in commodities), ﬁnding that
+speculators’ positions load positively on time series
+momentum, while hedger positions load negatively on
+it. Also, we consider the relative return predictability of
+positions, past price changes, and past roll yields. Gorton,
+Hayashi, and Rouwenhorst (2008) also link commodity
+momentum and speculator positions to the commodities’
+inventories.
+The rest of the paper is organized as follows. Section 2
+describes our data on futures returns and the positioning
+of hedgers and speculators. Section 3 documents time
+series momentum at horizons less than a year and
+reversals beyond that. Section 4 deﬁnes a time series
+momentum factor, studying its relation to other known
+return factors, its performance during extreme markets,
+and correlations within and across asset classes. Section 5
+examines the relation between time series and cross-
+sectional momentum, showing how time series momen-
+tum is a central driver of cross-sectional momentum as
+well as macro and managed futures hedge fund returns.
+Section 6 studies the evolution of time series momentum
+and its relation to investor speculative and hedging
+positions. Section 7 concludes.
+2. Data and preliminaries
+We describe brieﬂy the various data sources we use in
+our analysis.
+2.1. Futures returns
+Our data consist of futures prices for 24 commodities,
+12 cross-currency pairs (from nine underlying currencies),
+nine developed equity indexes, and 13 developed govern-
+ment bond futures, from January 1965 through December
+2009. These instruments are among the most liquid
+futures contracts in the world. 4 We focus on the most
+liquid instruments to avoid returns being contaminated
+by illiquidity or stale price issues and to match more
+4 We also conﬁrm the time series momentum returns are robust
+among more illiquid instruments such as illiquid commodities (feeder
+cattle, Kansas wheat, lumber, orange juice, rubber, tin), emerging market
+currencies and equities, and more illiquid ﬁxed income futures (not
+reported).
+T.J. Moskowitz et al. / Journal of Financial Economics 104 (2012) 228–250230

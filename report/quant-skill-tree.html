@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>量化研究员技能树</title>
+<style>
+  :root {
+    --ground: #f6f8fa;
+    --surface: #ffffff;
+    --ink: #182230;
+    --muted: #5b6b7b;
+    --hairline: #e3e8ee;
+    --accent: #0f766e;
+    --accent-ink: #0b5d57;
+    --accent-soft: #0f766e12;
+    --hot: #b45309;
+    --hot-soft: #b4530912;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ground: #0d1117;
+      --surface: #151b23;
+      --ink: #e6eaf0;
+      --muted: #8b98a9;
+      --hairline: #232b36;
+      --accent: #3fb9a9;
+      --accent-ink: #9fe0d8;
+      --accent-soft: #3fb9a918;
+      --hot: #e0a458;
+      --hot-soft: #e0a45818;
+    }
+  }
+  :root[data-theme="dark"] {
+    --ground: #0d1117;
+    --surface: #151b23;
+    --ink: #e6eaf0;
+    --muted: #8b98a9;
+    --hairline: #232b36;
+    --accent: #3fb9a9;
+    --accent-ink: #9fe0d8;
+    --accent-soft: #3fb9a918;
+    --hot: #e0a458;
+    --hot-soft: #e0a45818;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page { max-width: 1180px; margin: 0 auto; padding: 56px 28px 64px; }
+  header { margin-bottom: 34px; }
+  .eyebrow {
+    font-family: "SF Mono", "Consolas", "Menlo", monospace;
+    font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--accent); margin: 0 0 12px;
+  }
+  h1 {
+    font-size: 32px; line-height: 1.2; font-weight: 700;
+    letter-spacing: -0.01em; margin: 0 0 12px; text-wrap: balance;
+  }
+  .lede { font-size: 15px; color: var(--muted); max-width: 64ch; margin: 0; }
+
+  .root {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--accent); color: #ffffff;
+    font-weight: 700; font-size: 16px;
+    padding: 10px 20px; border-radius: 999px;
+    margin: 0 0 6px;
+  }
+  .trunk { height: 26px; width: 2px; background: var(--hairline); margin: 0 auto 22px; }
+
+  .branches {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 16px;
+  }
+  .branch {
+    background: var(--surface);
+    border: 1px solid var(--hairline);
+    border-radius: 12px;
+    padding: 16px 16px 14px;
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  .branch.is-new { border-top: 3px solid var(--hot); }
+  .branch:not(.is-new) { border-top: 3px solid var(--accent); }
+  .branch-head {
+    display: flex; align-items: center; justify-content: space-between;
+    font-weight: 700; font-size: 15px;
+  }
+  .branch-head .name { color: var(--accent-ink); }
+  .badge {
+    font-size: 11px; font-weight: 600; letter-spacing: 0.04em;
+    color: var(--hot); background: var(--hot-soft);
+    padding: 2px 8px; border-radius: 999px;
+  }
+  .leaves { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 7px; }
+  .leaves li {
+    position: relative; padding-left: 16px; font-size: 13.5px; color: var(--ink);
+  }
+  .leaves li::before {
+    content: ""; position: absolute; left: 2px; top: 9px;
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--accent);
+  }
+  .leaves li.new::before { background: var(--hot); }
+  .leaves li .tag {
+    font-size: 11px; color: var(--hot); vertical-align: super; margin-left: 3px;
+  }
+
+  .legend {
+    display: flex; flex-wrap: wrap; gap: 18px; margin-top: 24px;
+    font-size: 13px; color: var(--muted);
+  }
+  .legend .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
+  .legend .dot.orig { background: var(--accent); }
+  .legend .dot.new { background: var(--hot); }
+
+  .footnote {
+    margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--hairline);
+    font-size: 13px; color: var(--muted);
+  }
+  .footnote strong { color: var(--ink); font-weight: 600; }
+  .mono { font-family: "SF Mono", "Consolas", "Menlo", monospace; font-size: 0.92em; }
+
+  @media (max-width: 640px) {
+    .page { padding: 30px 18px 44px; }
+    h1 { font-size: 25px; }
+  }
+</style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="eyebrow">Quant Research · Skill Map</div>
+      <h1>量化研究员技能树</h1>
+      <p class="lede">从「拿到数据」到「证明一个因子到底赚的是什么钱」的完整闭环。整合你原有的 8 项技能树与本期新增内容，按研究流程从左到右排成七条主线。</p>
+    </header>
+
+    <div class="root">量化研究员技能树</div>
+    <div class="trunk"></div>
+
+    <div class="branches">
+      <section class="branch">
+        <div class="branch-head"><span class="name">数据工程</span></div>
+        <ul class="leaves">
+          <li>数据拉取与本地缓存</li>
+          <li>动态 HS300 股票池</li>
+          <li>Point-in-Time 结构</li>
+          <li class="new">样本外数据扩展<span class="tag">新</span></li>
+        </ul>
+      </section>
+
+      <section class="branch">
+        <div class="branch-head"><span class="name">因子研究</span></div>
+        <ul class="leaves">
+          <li>IC 体系（RankIC / ICIR）</li>
+          <li>期限结构（1/5/20/60）</li>
+          <li class="new">公式 DSL 与复现<span class="tag">新</span></li>
+          <li class="new">方向判断（避免符号翻车）<span class="tag">新</span></li>
+        </ul>
+      </section>
+
+      <section class="branch">
+        <div class="branch-head"><span class="name">组合回测</span></div>
+        <ul class="leaves">
+          <li>分层回测与单调性</li>
+          <li>长标签降频（重叠处理）</li>
+          <li class="new">回测闭环（净值/回撤/夏普）<span class="tag">新</span></li>
+          <li class="new">交易成本模型<span class="tag">新</span></li>
+        </ul>
+      </section>
+
+      <section class="branch">
+        <div class="branch-head"><span class="name">归因与风险</span></div>
+        <ul class="leaves">
+          <li>市值中性化</li>
+          <li>行业中性化</li>
+          <li class="new">β 中性化（组合层面）<span class="tag">新</span></li>
+          <li>因子归因（turnover20 案例）</li>
+        </ul>
+      </section>
+
+      <section class="branch is-new">
+        <div class="branch-head"><span class="name">多因子</span><span class="badge">新</span></div>
+        <ul class="leaves">
+          <li>因子相关性（值 vs IC 序列）</li>
+          <li>因子聚类（波动率家族）</li>
+          <li>合成方法（等权 vs IC 加权）</li>
+          <li>horizon 错配</li>
+        </ul>
+      </section>
+
+      <section class="branch is-new">
+        <div class="branch-head"><span class="name">验证与检验</span><span class="badge">新</span></div>
+        <ul class="leaves">
+          <li>样本切分（dev / val / test）</li>
+          <li>样本外 OOS 检验</li>
+          <li>因子衰减逐年拆解</li>
+          <li>风格轮动诊断</li>
+        </ul>
+      </section>
+
+      <section class="branch is-new">
+        <div class="branch-head"><span class="name">核心认知</span><span class="badge">新</span></div>
+        <ul class="leaves">
+          <li>IC 高 ≠ 夏普高</li>
+          <li>中性化是删信息</li>
+          <li>公开因子必然衰减</li>
+          <li>暂时与永久难以区分</li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="legend">
+      <span><span class="dot orig"></span>原有技能树（8 项，已延伸细化）</span>
+      <span><span class="dot new"></span>本期新增内容</span>
+    </div>
+
+    <p class="footnote"><strong>本期关键数字：</strong>样本内合成夏普 <span class="mono">0.82</span> → 样本外 <span class="mono">−0.49</span>；低波动与市值相关性仅 <span class="mono">+0.14</span>（HS300 内非规模效应）；低波动逐年拆解呈多年度周期，2018–2020 与 2025–2026 两次三连亏——指向风格轮动而非永久失效。</p>
+  </div>
+</body>
+</html>

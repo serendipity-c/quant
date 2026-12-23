@@ -1,0 +1,6 @@
+﻿version,factor_column,valid_months,mean_ic,ic_std,icir,negative_ic_ratio
+Raw Turnover20,turnover20,20,-0.10943583609245819,0.18043859937662585,-0.6064990333029296,0.75
+Size Neutralized,turnover_size_neutral,20,-0.09060211401622727,0.1357011924076405,-0.6676589380590146,0.8
+Industry Neutralized,turnover_industry_neutral,20,-0.02156589231306996,0.09413015347291266,-0.22910716191784242,0.55
+Industry + Size Neutralized,turnover_industry_size_neutral,20,-0.014030304474272202,0.08345158472827761,-0.16812508138647755,0.55
+Industry + Size + Volatility Orthogonalized,turnover_incremental_alpha,20,0.011510123236375966,0.0871560177726678,0.13206343670265247,0.45

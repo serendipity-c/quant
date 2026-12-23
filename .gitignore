@@ -1,0 +1,14 @@
+# GitHub hard-limits these generated datasets; keep them local.
+factor_library/ml_feature_panel.csv
+factor_library/extreme_return_reversal_tradable_10y.csv
+research_results/extreme_return_reversal_10y_dynamic_panel.csv
+research_results/volume_return_rank_divergence_20d_10y_dynamic_panel.csv
+research_results/return_stability_10y_dynamic_panel.csv
+data/hs300_2015_2024/hs300_daily_all_stocks.csv
+data/hs300_2015_2024/hs300_daily_basic.csv
+
+# Python and tooling caches.
+__pycache__/
+*.py[cod]
+.mpl_cache/
+.DS_Store

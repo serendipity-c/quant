@@ -1,0 +1,121 @@
+ 
+ 
+                                 
+ 
+ 
+Value and Momentum Everywhere
+Asness, Clifford S.; Moskowitz, Tobias; Heje Pedersen, Lasse
+Document Version
+Accepted author manuscript
+Published in:
+Journal of Finance
+DOI:
+10.1111/jofi.12021
+Publication date:
+2013
+License
+Other
+Citation for published version (APA):
+Asness, C. S., Moskowitz, T., & Heje Pedersen, L. (2013). Value and Momentum Everywhere. Journal of
+Finance, 68(3), 929-985. https://doi.org/10.1111/jofi.12021
+Link to publication in CBS Research Portal
+General rights
+Copyright and moral rights for the publications made accessible in the public portal are retained by the authors and/or other copyright owners
+and it is a condition of accessing publications that users recognise and abide by the legal requirements associated with these rights.
+Take down policy
+If you believe that this document breaches copyright please contact us (research.lib@cbs.dk) providing details, and we will remove access to
+the work immediately and investigate your claim.
+Download date: 08. okt.. 2026
+ 
+ 
+                                 
+ 
+ 
+ 
+ 
+ 
+Value and Momentum Everywhere 
+Clifford S. Asness, Tobias J. Moskowitz, and Lasse Heje Pedersen 
+Journal article (Post print version) 
+ 
+ 
+ 
+ 
+ 
+Asness, CS, Moskowitz, T & Heje This is the peer reviewed version of the following article 
+Pedersen, L 2013, 'Value and Momentum Everywhere' Journal of Finance, vol 68, nr. 3, s. 929-
+985., 10.1111/jofi.12021 which has been published in final form at . 
+This article may be used for non-commercial purposes in accordance with Wiley Terms and 
+Conditions for Self-Archiving. 
+ 
+ 
+ 
+ 
+ 
+Uploaded to Research@CBS: March 2016 
+ 
+ 
+Value and Momentum Everywhere 
+Cli
+fford S. Asness, Tobias J. Moskowitz, and Lasse Heje Pedersen∗ 
+Current Version: June 2012 
+Abs
+tract 
+We study the returns to value and momentum strategies jointly across eight diverse markets and asset 
+classes. Finding consistent value and momentum premia in every asset class, we further find strong 
+common factor structure among their returns. V alue and momentum are more positively correlated 
+across asset classes than passive exposures to the asset classes  themselves.  However, value and 
+momentum are negatively correlated both within and a cross asset classes. Our results indicate the 
+presence of common global risks that we characterize with a three factor model . G lobal funding 
+liquidity risk is a partial source of these patterns, which are identifiable only when examining value 
+and momentum  simultaneously across markets .  Our findings  present a challenge to existing 
+behavioral, institutional, and rational asset pricing theories that largely focus on U.S. equities. 
+∗Asness is at AQR Capital Management. Moskowitz is at the University of Chicago Booth School of Business and NBER  and is a consultant to AQR Capital. Pedersen is at the New York University Stern School of Business, 
+Copenhagen 
+Business School, AQR, CEPR, FRIC, and NBER. We thank Aaron Brown, John Cochrane, Kent 
+Daniel, 
+Gene Fama, Kenneth French, Cam Harvey (the editor), Ronen Israel, Robert Krail, John Liew, Harry 
+Mamaysky, Michael Mendelson, Stefan Nagel, Lars Nielsen, Otto Van Hemert, Jeff Wurgler, and an anonymous 
+referee 
+for helpful comments, as well as seminar participants at the University of Chicago, Princeton University, Duke 
+University, 
+the Danish Society of Financial Analysts with Henrik Amilon and Asbjørn Trolle as discussants, and the 
+NBER Summer Institute Asset Pricing Meetings with Kent Daniel as a discussant.  We also thank Radhika Gupta, 
+Kelvin 
+Hu, Sarah Jiang, Adam Klein, Ari Levine, Len Lorilla, Wes McKinney, and Karthik Sridharan for research 
+assistance.  AQR Capital invests in, among other things, value and momentum strategies.  The views expressed 
+here are those of the authors and not necessarily those of an y affiliated institution.  
+Two of the most studied capital market phenomena are the relation between an asset’s return and the 
+ratio of its “long-run” (or book) value relative to its current market value, termed the “ value” effect, 
+and the relation between an asset’s return and its recent relative performance history, termed the 
+“momentum” effect.  The returns to value and momentum strategies have become central to the 
+market efficiency debate and the focal points of asset pricing studies, generating numerous 
+competing theories for their existence. We offer new insights into these two market anomalies by 
+examining their returns jointly  across eight diverse markets and asset classes.  Chiefly, we find 
+significant return premia to value and momentum in every  asset class and strong co-movement of 
+their returns across asset classes , both of which challenge existing theories for their existence. We 
+provide a simple three factor model that captures the global returns across asset classes, the Fama -
+French U.S. stock portfolios, and a set of hedge fund indices. 
+The literature on market anomalies predominantly focuses on U.S. individual equities, and often 
+examines value or momentum separately. In the rare case where value and momentum are studied 
+outside of U.S. equities, they are also typically studied in isolation—separate from each other and 
+separate from other markets. We uncover unique evidence and features of value and momentum by 
+examining them jointly across eight different markets and asset classes (individual stocks in the U.S., 
+U.K., Europe, and Japan, country equity index futures, government bonds, currencies, and
+commodity futures).
+1  Although some of these markets have been analyzed in isolation, our joint
+approach provides unique evidence on several key and novel questions about these pervasive market
+phenomena.
+Specifically, how much variation exists  in value and momentum premia  across markets and 
+asset classes?  How correlated are value and momentum returns across these diverse markets and 
+asset classes with different geographies, structures, investor types, and securities?  What are the 
+economic drivers of value and momentum premia and their correlation structure? What is a natural 
+benchmark model for portfolios of global securities across different asset classes?  
+1Early evidence on U.S. equit ies finds value stocks on average outperform growth stocks (Stattman (1980), Rosenberg, Reid, and Lanstein (1985), and Fama and French (1992)) and stocks with high positive momentum (high 
+6-12 month past returns) outperform sto cks with low momentum, ( Jegadeesh and Titman (1993)  and  Asness 
+(1994)). Similar effects are found in other equity markets (Fama and French (1998), Rouwenhorst (1998), Liew and 
+Vassalou (2000), Griffin, Ji, and Martin (2003), Chui, Wei, and Titman (201 0)), and in country equity indices 
+(Asness, Liew, and Stevens (1997) and  Bhojraj and Swaminathan (2006)). Momentum is also foun d in currencies 
+(Shleifer and Summers  (1990), Kho (1 996), and LeBaron (1999)) and commodities (Erb  and Harvey (2 006) and 
+Gorton, Hayashi, and Rouwenhorst (2008)).
+1  

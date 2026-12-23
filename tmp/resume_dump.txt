@@ -1,0 +1,110 @@
+======== BODY PARAGRAPHS ========
+[P0] style='Normal' align=LEFT (0) text=''
+      run: text='' bold=True size=9.0 color=None font=微软雅黑
+      run: text='' bold=None size=None color=None font=微软雅黑
+[P1] style='Normal' align=LEFT (0) text=''
+[P2] style='Normal' align=LEFT (0) text=''
+      run: text='' bold=True size=9.0 color=None font=微软雅黑
+[P3] style='Normal' align=LEFT (0) text=''
+[P4] style='Normal' align=LEFT (0) text=''
+      run: text='' bold=True size=9.0 color=None font=微软雅黑
+[P5] style='Normal' align=LEFT (0) text=''
+[P6] style='Normal' align=LEFT (0) text=''
+      run: text='' bold=True size=12.0 color=None font=微软雅黑
+      run: text='' bold=True size=12.0 color=None font=微软雅黑
+[P7] style='Normal' align=LEFT (0) text=''
+[P8] style='Normal' align=LEFT (0) text=''
+[P9] style='Normal' align=LEFT (0) text='实习/项目'
+      run: text='' bold=True size=12.0 color=None font=微软雅黑
+      run: text='实习/项目' bold=True size=12.0 color=None font=微软雅黑
+[P10] style='Normal' align=None text='深圳巨鹿科技有限公司 ｜ AI量化产品设计 & 开发 |  2026.05–2026.09'
+      run: text='深圳巨鹿科技有限公司' bold=True size=9.0 color=None font=微软雅黑
+      run: text=' ｜ ' bold=True size=9.0 color=None font=微软雅黑
+      run: text='AI量化' bold=True size=9.0 color=None font=微软雅黑
+      run: text='产品设计 & 开发' bold=True size=9.0 color=None font=微软雅黑
+      run: text=' ' bold=True size=9.0 color=None font=微软雅黑
+      run: text='|  2026.0' bold=False size=9.0 color=None font=微软雅黑
+      run: text='5' bold=False size=9.0 color=None font=微软雅黑
+      run: text='–2026.0' bold=False size=9.0 color=None font=微软雅黑
+      run: text='9' bold=False size=9.0 color=None font=微软雅黑
+[P11] style='Normal' align=None text='SystemQuant(a股量化平台)经过26个版本迭代，已形成可一键部署的web应用（0-1）'
+      run: text='SystemQuant(a股量化平台)经过26个版本迭代，已形成可一键部署的web应用（0-1）' bold=True size=9.0 color=None font=微软雅黑
+[P12] style='Normal' align=None text='• 需求定义与用户研究：以自身量化研究工作流为蓝本绘制用户旅程（数据准备 → 因子研究 → 回测验证 → 决策复盘），提炼“因子构造门槛高、回测环境搭建成本大、研究成果难沉淀”三大核心痛点，据此确立“研究工具而非交易工具”的产品定位，并冻结 MVP 发布范围'
+      run: text='• ' bold=False size=8.5 color=None font=微软雅黑
+      run: text='需求定义与用户研究' bold=False size=9.0 color=None font=微软雅黑
+      run: text='：以自身量化研究工作流为蓝本绘制用户旅程（数据准备 → 因子研究 → 回测验证 → 决策复盘），提炼“因子构造门槛高、回测环境搭建成本大、研究成果难沉淀”三大核心痛点，据此确立“研究工具而非交易工具”的产品定位，并冻结 MVP 发布范围' bold=False size=9.0 color=None font=微软雅黑
+[P13] style='Normal' align=None text='• 产品机制设计：主导设计因子表达式 DSL，对标 WorldQuant 等业界因子语法，让用户以 RANK(TS_MEAN(x, 20)) 一行表达式替代编写 Python 代码完成因子定义；通过 AST 语法白名单机制兼顾 Web 输入场景下的易用性与安全性'
+      run: text='• ' bold=False size=8.5 color=None font=微软雅黑
+      run: text='产品机制设计' bold=False size=9.0 color=None font=微软雅黑
+      run: text='：主导设计因子表达式 DSL，对标 WorldQuant 等业界因子语法，让用户以 RANK(TS_MEAN(x, 20)) 一行表达式替代编写 Python 代码完成因子定义；通过 AST 语法白名单机制兼顾 Web 输入场景下的易用性与安全性' bold=False size=9.0 color=None font=微软雅黑
+[P14] style='Normal' align=None text='• 需求分级与质量门禁：建立 P0/P1/P2 三级需求池（50 项功能），P0 定义为上线阻断项并配套自动化验收脚本；设计“未登录可浏览、写操作才触发登录”的渐进式使用路径，预览类页面显著标注“样例数据、未接真实账户”，主动管理用户预期'
+      run: text='• ' bold=False size=8.5 color=None font=微软雅黑
+      run: text='需求分级与质量门禁' bold=False size=9.0 color=None font=微软雅黑
+      run: text='：建立 P0/P1/P2 三级需求池（' bold=False size=9.0 color=None font=微软雅黑
+      run: text='5' bold=False size=9.0 color=None font=微软雅黑
+      run: text='0 项功能），P0 定义为上线阻断项并配套自动化验收脚本；设计“未登录可浏览、写操作才触发登录”的渐进式使用路径，预览类页面显著标注“样例数据、未接真实账户”，主动管理用户预期' bold=False size=9.0 color=None font=微软雅黑
+[P15] style='Normal' align=None text='• AI 能力产品化设计： AI 辅助决策模块——集成 LLM 估值分析、Kelly 仓位测算、联网多源信息检索与截图技术分析，将模型输出组织为结构化、可回溯的研究报告，探索“人机协作研究”的产品形态'
+      run: text='• ' bold=False size=8.5 color=None font=微软雅黑
+      run: text='AI 能力产品化设计：' bold=False size=9.0 color=None font=微软雅黑
+      run: text=' AI 辅助决策模块——集成 LLM 估值分析、Kelly 仓位测算、联网多源信息检索与截图技术分析，将模型输出组织为结构化、可回溯的研究报告，探索“人机协作研究”的产品形态' bold=False size=9.0 color=None font=微软雅黑
+[P16] style='Normal' align=None text='兴和基金管理有限公司 | AI 量化产品  |  2025.11–2026.02'
+      run: text='兴和基金管理有限公司 | AI 量化产品' bold=True size=9.0 color=None font=微软雅黑
+      run: text='  |  2025.11–2026.02' bold=False size=9.0 color=None font=微软雅黑
+[P17] style='Normal' align=None text='智盯盘（智能盯盘软件）截止离职已经上线面向内部用户试运行（0-1）'
+      run: text='智盯盘（智能盯盘软件）截止离职已经上线面向内部用户试运行（0-1）' bold=True size=9.0 color=None font=微软雅黑
+[P18] style='Normal' align=None text='• 产品设计： 从0到1主导设计内部 AI 智能盯盘产品「智盯盘」，围绕投资人员“信息获取分散、市场异动难以及时发现、盘后复盘效率低”等痛点，梳理核心使用场景与产品需求，完成产品功能架构设计。'
+      run: text='• ' bold=False size=8.5 color=None font=微软雅黑
+      run: text='产品设计' bold=False size=9.0 color=None font=微软雅黑
+      run: text='： 从0到1主导设计内部 AI 智能盯盘产品「智盯盘」，围绕投资人员“信息获取分散、市场异动难以及时发现、盘后复盘效率低”等痛点，梳理核心使用场景与产品需求，完成产品功能架构设计。' bold=False size=9.0 color=None font=微软雅黑
+[P19] style='Normal' align=None text='• 功能规划： 设计市场行情监控、异动识别与推送、市场情绪分析、交易辅助建议、每日复盘等核心模块，将多源金融数据转化为可直接使用的投资信息。'
+      run: text='• ' bold=False size=8.5 color=None font=微软雅黑
+      run: text='功能规划' bold=False size=9.0 color=None font=微软雅黑
+      run: text='： 设计市场行情监控、异动识别与推送、市场情绪分析、交易辅助建议、每日复盘等核心模块，将多源金融数据转化为可直接使用的投资信息。' bold=False size=9.0 color=None font=微软雅黑
+[P20] style='Normal' align=None text='• 产品落地： 使用 Claude Code 协同完成 Web 产品开发与功能实现，参与数据接入、核心逻辑设计及交互流程搭建，推动「智盯盘」从需求构思落地为可实际使用的内部产品。累计60余名内部用户，周调用次数达到2000+次。核心内容一周后仍保持高活跃。'
+      run: text='• ' bold=False size=8.5 color=None font=微软雅黑
+      run: text='产品落地' bold=False size=9.0 color=None font=微软雅黑
+      run: text='： 使用 Claude Code 协同完成 Web 产品开发与功能实现，参与数据接入、核心逻辑设计及交互流程搭建，推动「智盯盘」从需求构思落地为可实际使用的内部产品。' bold=False size=9.0 color=None font=微软雅黑
+      run: text='累计60余名内部用户，周调用次数达到2000+次。核心内容一周后仍保持高活跃。' bold=False size=9.0 color=None font=微软雅黑
+[P21] style='Normal' align=None text='• 产品迭代： 根据实际使用效果持续优化产品功能与信息呈现方式，并结合量化策略回测结果分析交易信号有效性，为后续策略与产品迭代提供依据。。'
+      run: text='• ' bold=False size=8.5 color=None font=微软雅黑
+      run: text='产品迭代' bold=False size=9.0 color=None font=微软雅黑
+      run: text='： 根据实际使用效果持续优化产品功能与信息呈现方式，并结合量化策略回测结果分析交易信号有效性，为后续策略与产品迭代提供依据。' bold=False size=9.0 color=None font=微软雅黑
+      run: text='。' bold=False size=9.0 color=None font=微软雅黑
+[P22] style='Normal' align=None text='海坤投资 | 行业研究员  |  2025.09–2025.11'
+      run: text='海坤投资 | 行业研究员' bold=True size=9.0 color=None font=微软雅黑
+      run: text='  |  2025.09–2025.11' bold=False size=9.0 color=None font=微软雅黑
+[P23] style='Normal' align=None text='• 用户与市场研究：参与完成 2.8 万字 IP 产业研究报告，整合行业数据库、财报与市场信息，分析全球 IP 市场、游戏出海与商业化模式，为投资决策提供结构化结论'
+      run: text='• ' bold=False size=8.5 color=None font=微软雅黑
+      run: text='用户与市场研究' bold=False size=9.0 color=None font=微软雅黑
+      run: text='：参与完成 2.8 万字 IP 产业研究报告，整合行业数据库、财报与市场信息，分析全球 IP 市场、游戏出海与商业化模式，为投资决策提供结构化结论' bold=False size=9.0 color=None font=微软雅黑
+[P24] style='Normal' align=None text='诚通企业管理（北京）有限公司 | 用研实习生  |  2024.06–2024.12'
+      run: text='诚通企业管理（北京）有限公司 | ' bold=True size=9.0 color=None font=微软雅黑
+      run: text='用研' bold=True size=9.0 color=None font=微软雅黑
+      run: text='实习生' bold=True size=9.0 color=None font=微软雅黑
+      run: text='  |  2024.06–2024.12' bold=False size=9.0 color=None font=微软雅黑
+[P25] style='Normal' align=None text='• 用户洞察：基于 SQL 提取并分析细分市场用户行为数据，使用 K-means 聚类识别三类核心用户群体，辅助建立客户生命周期模型。'
+      run: text='• ' bold=False size=8.5 color=None font=微软雅黑
+      run: text='用户洞察：基于 SQL 提取并分析细分市场用户行为数据，使用 K-means 聚类识别三类核心用户群体，辅助建立客户生命周期模型。' bold=False size=9.0 color=None font=微软雅黑
+[P26] style='Normal' align=None text='• 产品优化：结合用户行为与生命周期阶段分析，调整产品功能优先级，推动不同用户群体的需求满足；具备从数据发现问题到提出产品优化方向的完整经验。'
+      run: text='• ' bold=False size=8.5 color=None font=微软雅黑
+      run: text='产品优化' bold=False size=9.0 color=None font=微软雅黑
+      run: text='：结合用户行为与生命周期阶段分析，调整产品功能优先级，推动不同用户群体的需求满足；具备从数据发现问题到提出产品优化方向的完整经验。' bold=False size=9.0 color=None font=微软雅黑
+[P27] style='Normal' align=None text='全国大学生商业精英挑战赛·品牌策划大赛｜全国一等奖\n杞滋堂枸杞品牌年轻化升级｜项目成员'
+      run: text='全国大学生商业精英挑战赛·品牌策划大赛｜全国一等奖' bold=True size=9.0 color=None font=微软雅黑
+      run: text='\n' bold=True size=9.0 color=None font=微软雅黑
+      run: text='杞滋堂枸杞品牌年轻化升级｜项目成员' bold=False size=9.0 color=None font=微软雅黑
+[P28] style='Normal' align=None text='• 用户研究： 针对枸杞行业年轻用户流失与品牌认知弱等问题开展市场、竞品及问卷调研，提炼“轻养生、熬夜、个性、体验、朋克养生”等核心用户需求，并完成用户分层与画像。'
+      run: text='• ' bold=False size=8.5 color=None font=微软雅黑
+      run: text='用户研究： 针对枸杞行业年轻用户流失与品牌认知弱等问题开展市场、竞品及问卷调研，提炼“轻养生、熬夜、个性、体验、朋克养生”等核心用户需求，并完成用户分层与画像。' bold=False size=9.0 color=None font=微软雅黑
+[P29] style='Normal' align=None text='• 产品规划： 基于用户需求，将“传统枸杞”转化为年轻化、场景化产品方案，规划饮品、功能食品、休闲零食等产品矩阵，并设计具体产品形态与使用场景。'
+      run: text='• ' bold=False size=8.5 color=None font=微软雅黑
+      run: text='产品规划： 基于用户需求，将“传统枸杞”转化为年轻化、场景化产品方案，规划饮品、功能食品、休闲零食等产品矩阵，并设计具体产品形态与使用场景。' bold=False size=9.0 color=None font=微软雅黑
+[P30] style='Normal' align=None text='• 数字产品设计： 规划品牌线上产品平台信息架构及核心功能，包括产品分类/详情、在线购物、会员体系、服务预约及内容社区，打通品牌认知、用户互动与购买转化链路。'
+      run: text='• ' bold=False size=8.5 color=None font=微软雅黑
+      run: text='数字产品设计' bold=False size=9.0 color=None font=微软雅黑
+      run: text='： 规划品牌线上产品平台信息架构及核心功能，包括产品分类/详情、在线购物、会员体系、服务预约及内容社区，打通品牌认知、用户互动与购买转化链路。' bold=False size=9.0 color=None font=微软雅黑
+      run: text='' bold=True size=10.0 color=None font=None
+======== TABLES ========
+SECTION 0: page=7560310x10692130 margins L467995 R467995 T53975 B36195
+======== STYLES USED ========
+style 'Normal': size=10.5 bold=None font=None

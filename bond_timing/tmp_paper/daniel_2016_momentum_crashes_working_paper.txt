@@ -1,0 +1,127 @@
+NBER WORKING PAPER SERIES
+MOMENTUM CRASHES
+Kent Daniel
+Tobias J. Moskowitz
+Working Paper 20439
+http://www.nber.org/papers/w20439
+NATIONAL BUREAU OF ECONOMIC RESEARCH
+1050 Massachusetts Avenue
+Cambridge, MA 02138
+August 2014
+For helpful comments and discussions, we thank Cliff Asness, John Cochrane, Pierre Collin-Dufresne,
+Eugene Fama, Andrea Frazzini, Gur Huberman, Ronen Israel, Mike Johannes, John Liew, Lasse Pedersen,
+Tano Santos, Paul Tetlock, Sheridan Titman, Narasimhan Jegadeesh, Will Goetzmann, an anonymous
+referee, and participants of the NBER Asset Pricing Summer Institute, the Quantitative Trading &
+Asset Management Conference at Columbia, the 5-Star Conference at NYU, and seminars at Columbia,
+Rutgers, University of Texas at Austin, USC, Yale, Aalto, BI Norwegian Business School, Copenhagen
+Business School, Swiss Finance Institute, the Q group, Kepos Capital, and SAC. Moskowitz has an
+ongoing relationship with AQR Capital, who invests in, among many other things, momentum strategies.
+The views expressed herein are those of the authors and do not necessarily reflect the views of the
+National Bureau of Economic Research.
+At least one co-author has disclosed a financial relationship of potential relevance for this research.
+Further information is available online at http://www.nber.org/papers/w20439.ack
+NBER working papers are circulated for discussion and comment purposes. They have not been peer-
+reviewed or been subject to the review by the NBER Board of Directors that accompanies official
+NBER publications.
+© 2014 by Kent Daniel and Tobias J. Moskowitz. All rights reserved. Short sections of text, not to
+exceed two paragraphs, may be quoted without explicit permission provided that full credit, including
+© notice, is given to the source.
+
+Momentum Crashes
+Kent Daniel and Tobias J. Moskowitz
+NBER Working Paper No. 20439
+August 2014
+JEL No. G11,G12
+ABSTRACT
+Despite their strong positive average returns across numerous asset classes, momentum strategies can
+experience infrequent and persistent strings of negative returns. These momentum crashes are partly
+forecastable. They occur in “panic” states – following market declines and when market volatility
+is high – and are contemporaneous with market rebounds. We show that the low ex-ante expected
+returns in panic states are consistent with a conditionally high premium attached to the option-like
+payoffs of past losers. An implementable dynamic momentum strategy based on forecasts of momentum’s
+mean and variance approximately doubles the alpha and Sharpe Ratio of a static momentum strategy,
+and is not explained by other factors. These results are robust across multiple time periods, international
+equity markets, and other asset classes.
+Kent Daniel
+Graduate School of Business
+Columbia University
+3022 Broadway, Uris Hall 421
+New York, NY 10027
+and NBER
+kd2371@columbia.edu
+Tobias J. Moskowitz
+Booth School of Business
+University of Chicago
+5807 S. Woodlawn Ave.
+Chicago, IL  60637
+and NBER
+tobias.moskowitz@chicagobooth.edu
+
+1 Introduction
+A momentum strategy is a bet on past returns predicting the cr oss-section of future returns,
+typically implemented by buying past winners and selling pa st losers. Momentum is pervasive:
+the academic literature documents the eﬃcacy of momentum st rategies across multiple time
+periods, many markets, and in numerous asset classes. 1
+However, the strong positive average returns and Sharpe rat ios of momentum strategies are
+punctuated with occasional “crashes.” Like the returns to t he carry trade in currencies (e.g.,
+Brunnermeier, Nagel, and Pedersen (2008)), momentum retur ns are negatively skewed, and
+the negative returns can be pronounced and persistent. In ou r 1927 to 2013 U.S. equity sample,
+the two worst months for a momentum strategy that buys the top decile of past 12-month
+winners and shorts the bottom decile of losers are consecuti ve: July and August of 1932. Over
+this short period, the past-loser decile portfolio returne d 232%, while the past-winner decile
+portfolio had a gain of only 32%. In a more recent crash, over t he three-month period from
+March to May of 2009, the past-loser decile rose by 163%, whil e the decile portfolio of past
+winners gained only 8%.
+We investigate the impact and potential predictability of t hese momentum crashes, which
+appear to be a key and robust feature of momentum strategies. We ﬁnd that crashes tend to
+occur in times of market stress, when the market has fallen an d ex-ante measures of volatility
+are high, coupled with an abrupt rise in contemporaneous mar ket returns.
+Our result is consistent with that of Cooper, Gutierrez, and Hameed (2004) and Stivers and
+Sun (2010), who ﬁnd, respectively, that the momentum premiu m falls when the past three-
+year market return has been negative and that the momentum pr emium is low when market
+1Momentum strategies were ﬁrst documented in U.S. common sto ck returns from 1965 to 1989 by Jegadeesh
+and Titman (1993) and Asness (1994), by sorting ﬁrms on the ba sis of three to 12 month past returns.
+Subsequently, Jegadeesh and Titman (2001) show the continu ing eﬃcacy of US equity momentum portfolios
+in common stock returns in the 1990 to 1998 period. Israel and Moskowitz (2013) show the robustness of
+momentum prior to and after these studies from 1927 to 1965 an d from 1990 to 2012. There is evidence
+of momentum going back to the Victorian age from Chabot, Remy , and Jagannathan (2009) and evidence
+from 1801 to 2012 from Geczy and Samonov (2013) in what the aut hors call “the world’s longest backtest.”
+Moskowitz and Grinblatt (1999) ﬁnd momentum in industry por tfolios. Rouwenhorst (1998) and Rouwenhorst
+(1999) ﬁnds momentum in developed and emerging equity marke ts, respectively. Asness, Liew, and Stevens
+(1997) ﬁnd momentum in country indices. Okunev and White (20 03) ﬁnd momentum in currencies; Erb and
+Harvey (2006) in commodities; Moskowitz, Ooi, and Pedersen (2012) in exchange traded futures contracts;
+and Asness, Moskowitz, and Pedersen (2013), who integrate t his evidence across markets and asset classes,
+ﬁnd momentum in bonds as well.
+1
+volatility is high. Cooper, Gutierrez, and Hameed (2004) oﬀ er a behavioral explanation for
+these facts that may also be consistent with momentum perfor ming particularly poorly during
+market rebounds if those are also times when assets become mo re mispriced. However, we
+investigate another source for these crashes by examining c onditional risk measures.
+In particular, the patterns we ﬁnd are suggestive of the chan ging beta of the momentum
+portfolio partly driving the momentum crashes. The time var iation in betas of return sorted
+portfolios was ﬁrst documented by Kothari and Shanken (1992 ), who argue that, by their
+nature, past-return sorted portfolios will have signiﬁcan t time-varying exposure to systematic
+factors. Because momentum strategies are long/overweight (short/underweight) past winners
+(losers), they will have positive loadings on factors which have had a positive realization over
+the formation period of the momentum strategy.
+Grundy and Martin (2001) apply Kothari and Shanken’s insigh ts to price momentum strate-
+gies. Intuitively, the result is straightforward, if not of ten appreciated: when the market has
+fallen signiﬁcantly over the momentum formation period – in our case from 12 months ago to
+one month ago – there is a good chance that the ﬁrms that fell in tandem with the market
+were and are high beta ﬁrms, and those that performed the best were low beta ﬁrms. Thus,
+following market declines, the momentum portfolio is likel y to be long low-beta stocks (the
+past winners), and short high-beta stocks (the past losers) . We verify empirically that there is
+dramatic time variation in the betas of momentum portfolios . We ﬁnd that, following major
+market declines, betas for the past-loser decile can rise ab ove 3, and fall below 0.5 for past
+winners. Hence, when the market rebounds quickly, momentum strategies will crash because
+they have a conditionally large negative beta.
+Grundy and Martin (2001) argue that performance of momentum strategies is dramatically
+improved, particularly in the pre-WWII era, by dynamically hedging market and size risk.
+However, their hedged portfolio is constructed based on forward-looking betas, and is therefore
+not an implementable strategy. We show that this results in a strong bias in estimated
+returns, and that a hedging strategy based on ex-ante betas does not exhibit the performance
+improvement noted in Grundy and Martin (2001).
+The source of the bias is a striking correlation of the loser- portfolio beta with the return on
+the market. Using a Henriksson and Merton (1981) speciﬁcati on, we calculate up- and down-
+betas for the momentum portfolios and show that, in a bear mar ket, a momentum portfolio’s
+2
